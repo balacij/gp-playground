@@ -4,7 +4,6 @@ import qualified EvoAlg.Grammatical as GE
 import qualified Lang.Math.Grammar.AST as M
 
 import Data.Text (Text)
-import Data.Maybe (fromMaybe)
 
 import GE.Common
 
